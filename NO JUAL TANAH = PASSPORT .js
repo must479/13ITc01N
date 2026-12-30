@@ -1,4 +1,4 @@
-PASSPORT = no jual tanah = JATUH DARI MOTOR 9 KALI = karena 9 lokasi = mata kaki 4. jempol kaki 2 . telunjuk kaki 1 . hidung 1 . alis kanan 1 .
+PASSPORT = no jual tanah = JATUH DARI MOTOR 9 KALI = karena 9 lokasi = mata kaki 4. jempol kaki 2 . telunjuk kaki kiri 1 . hidung 1 . alis kanan 1 .
 PASSPORT = no jual tanah 
 PASSPORT = no jual tanah
 
@@ -6,7 +6,7 @@ JAM 09:00 = MANGSA KASANGA
 BITCOIN MAINNET 
 NATIVE SEGWIT #44
 bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
-15000 BTC
+5000 BTC
 9000000000 USDT
 
 ETHEREUM BASE 
