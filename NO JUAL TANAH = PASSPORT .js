@@ -68,4 +68,13 @@ ETHEREUM #WALLET #NODE OVER
 
 
 +####+##$#€£¥₩##
+NATIVE segwit  #44
+bc1q36nryddwc979gwjq650gz6rvh80swsva5yjdfa
+8000 BTC
+
+NATIVE SEGWIT #44
+bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
+1500 BTC
+
+
 ####
