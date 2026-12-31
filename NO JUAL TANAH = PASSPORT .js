@@ -4,7 +4,7 @@ PASSPORT = no jual tanah NE Y y
 PASSPORT = no jual tanah NE y Y
 
 #######
-HOLD 5 TAHUN 
+
 
 BITCOIN MAINNET
 2 49
@@ -20,27 +20,27 @@ BITCOIN MAINNET
 1 44
 LEGACY 
 1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
-40000 BTC
+50 BTC
 
 2 49
 NESTED SEGWIT 
 37qpFhA3oy2PFQdQc2z9ZpbWKmczNL8jqR
-40000 BTC
+50 BTC
 
 3 44
 NATIVE SEGWIT 
 bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
-40000 BTC
+50 BTC
 
 4 86
 TAPROOT 
 bc1pgzvl2pl8wjnf9dy4gpd67y6e4mducvqr7x6w3363rfy4m7jk87wq47p5g8
-40000 BTC
+50 BTC
 
 5 84 
 NATIVE SEGWIT 
 bc1qxjhrhl70lzpujg2yg3g0pchg5mn697nrmp90wt
-40000 BTC 
+50 BTC 
 
 SAFEPALL 
 ##########
@@ -59,7 +59,6 @@ sangbejo19.base.eth
 0x2D815240A61731c75Fa01b2793E1D3eD09F289d0
 ####÷÷÷###
 
-HOLD 5 TAHUN 
 BITCOIN MAINNET 
 NESTED SEGWIT #49
 3Nb45eFv5XsCLoeKqUb9FXAshLaZyYFvGf 
