@@ -5,6 +5,10 @@ PASSPORT = no jual tanah NE y Y
 
 ##
 
+MAINNET BITCOIN 
+LEGACY #44
+121wYgZxUD8FfBGyVx86pdtAqwMYPcKBLu
+1 BTC
 
 
 ####
@@ -68,9 +72,16 @@ bc1phh277gw7pq0kkqt7l0dsljq9uq4teuc6uk0za5k2wgefewpsrpdq2lnlns
 1 BTC
 9000000 USDT
 
+NATIVE segwit #84
+bc1quhqpyj3dycu49ntjzlmlnw7m0jyu75q6d6hget
+1 BTC 
+43200000 USDT
+
+
+
 ETHEREUM OKEXCHAIN #WALLET #NODE OVER
 0x1372354ce766372f1D6E9ce38eFB634D1210D8AB
-1 WBTC 
+2 OKT
 
 +####+##$#€£¥₩##
 ####
