@@ -70,12 +70,12 @@ BITCOIN MAINNET
 TAPROOT #86 #45
 bc1phh277gw7pq0kkqt7l0dsljq9uq4teuc6uk0za5k2wgefewpsrpdq2lnlns 
 1 BTC
-9000000 USDT
+9000000 USDT 
 
 NATIVE segwit #84
 bc1quhqpyj3dycu49ntjzlmlnw7m0jyu75q6d6hget
 1 BTC 
-43200000 USDT
+43200000 USDT 
 
 
 
