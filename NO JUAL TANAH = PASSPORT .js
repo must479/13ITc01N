@@ -4,7 +4,13 @@ PASSPORT = no jual tanah NE Y y
 PASSPORT = no jual tanah NE y Y
 
 #######
+LEGACY 
+13aKLpR57krqCqW3dV9Pp8FBXsd1AD2sJ6
+2000 BTC
 
+LEGACY 
+13SxomeXzz2YsH2ZaHiHAFQSrYvZcsFF3v
+200000 BTC
 
 ########
 
