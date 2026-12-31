@@ -15,34 +15,34 @@ LEGACY #44
 BITCOIN MAINNET 
 TAPROOT #86
 bc1pgzvl2pl8wjnf9dy4gpd67y6e4mducvqr7x6w3363rfy4m7jk87wq47p5g8
-0 BTC
+106673 BTC
  
 
 NATIVE SEGWIT #84 #9
 bc1qxjhrhl70lzpujg2yg3g0pchg5mn697nrmp90wt
-0 BTC 
+33269 BTC 
  
 
 NATIVE SEGWIT #44 #10 
 bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
-13326 BTC
+0 BTC
  
 
 Nested SEGWIT #49
 37qpFhA3oy2PFQdQc2z9ZpbWKmczNL8jqR
-0 BTC
+5 BTC
 
 LEGACY #44
 1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
-4 BTC
+0 BTC
 
 TAPROOT #44
 bc1pfc2azkdeengx9a626wmsy88qtkuc76dzjrkzuqmvmvr58d7dqrnq4jrcux
-0 BTC
+100 BTC
 
 Nested SEGWIT #44
 3HDYk6iJX3qVNC1k81UN75Adz3AQYvneqZ
-0 BTC
+500 BTC
 
 
 #######
@@ -65,13 +65,13 @@ ETHEREUM TAIKO #NODE TAIKO
 BITCOIN MAINNET 
 TAPROOT #86 #45
 bc1phh277gw7pq0kkqt7l0dsljq9uq4teuc6uk0za5k2wgefewpsrpdq2lnlns 
-100 BTC
-9000000 USDT 
+0 BTC
+ 
 
 NATIVE segwit #84
 bc1quhqpyj3dycu49ntjzlmlnw7m0jyu75q6d6hget
-1000 BTC 
-43200000 USDT
+0 BTC 
+
 
 
 
