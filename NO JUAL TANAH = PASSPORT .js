@@ -3,14 +3,16 @@ PASSPORT = no jual tanah HOME NE Y
 PASSPORT = no jual tanah NE Y y
 PASSPORT = no jual tanah NE y Y
 
++.+
 #######
 LEGACY 
 13aKLpR57krqCqW3dV9Pp8FBXsd1AD2sJ6
-900 BTC
+741 BTC
 
 LEGACY MARKET 
 13SxomeXzz2YsH2ZaHiHAFQSrYvZcsFF3v
-20000 BTC
+13223 BTC
+
 
 ########
 
@@ -18,23 +20,27 @@ BITCOIN MAINNET
 1 44
 LEGACY 
 1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
-100 BTC
+93 BTC
 
 2 49
 NESTED SEGWIT 
 37qpFhA3oy2PFQdQc2z9ZpbWKmczNL8jqR
-0 BTC
+61 BTC
 
 3 84 
 NATIVE SEGWIT 
 bc1qxjhrhl70lzpujg2yg3g0pchg5mn697nrmp90wt
-0 BTC 
+868 BTC 
 
 4 86
 TAPROOT 
 bc1pgzvl2pl8wjnf9dy4gpd67y6e4mducvqr7x6w3363rfy4m7jk87wq47p5g8
-0 BTC
+3627 BTC
 
+5 44
+NESTED SEGWIT 
+3HDYk6iJX3qVNC1k81UN75Adz3AQYvneqZ
+172 BTC
 
 SAFEPALL 
 HOLD 5 TAHUN 
@@ -57,14 +63,14 @@ sangbejo19.base.eth
 BITCOIN MAINNET 
 NESTED SEGWIT #49
 bc1quhqpyj3dycu49ntjzlmlnw7m0jyu75q6d6hget 
-900 BTC
+147 BTC
 
 LEGACY #44 
 1GNoWpTosfaoaPC2kaVrgLrHLVc5L8mcTh
-2000 BTC
+158 BTC
 
 
-OVER 
+OVER node
 ######
 
 ETHEREUM #WALLET #NODE OVER
@@ -76,11 +82,11 @@ ETHEREUM #WALLET #NODE OVER
 +####+##$#€£¥₩##
 NATIVE segwit  #44
 bc1q36nryddwc979gwjq650gz6rvh80swsva5yjdfa
-8000 BTC
+1757 BTC
 
 NATIVE SEGWIT #44
 bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
-1500 BTC
+146 BTC
 
 
 ####
