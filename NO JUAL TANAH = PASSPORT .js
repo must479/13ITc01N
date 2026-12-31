@@ -20,27 +20,27 @@ BITCOIN MAINNET
 1 44
 LEGACY 
 1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
-50 BTC
+530 BTC
 
 2 49
 NESTED SEGWIT 
 37qpFhA3oy2PFQdQc2z9ZpbWKmczNL8jqR
-50 BTC
+530 BTC
 
 3 44
 NATIVE SEGWIT 
 bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
-50 BTC
+530 BTC
 
 4 86
 TAPROOT 
 bc1pgzvl2pl8wjnf9dy4gpd67y6e4mducvqr7x6w3363rfy4m7jk87wq47p5g8
-50 BTC
+530 BTC
 
 5 84 
 NATIVE SEGWIT 
 bc1qxjhrhl70lzpujg2yg3g0pchg5mn697nrmp90wt
-50 BTC 
+530 BTC 
 
 SAFEPALL 
 ##########
