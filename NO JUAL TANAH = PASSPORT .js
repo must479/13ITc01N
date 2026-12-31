@@ -3,12 +3,6 @@ PASSPORT = no jual tanah HOME NE Y
 PASSPORT = no jual tanah NE Y y
 PASSPORT = no jual tanah NE y Y
 
-##
-
-MAINNET BITCOIN 
-LEGACY #44
-121wYgZxUD8FfBGyVx86pdtAqwMYPcKBLu
-0 BTC
 
 
 ####
@@ -61,6 +55,9 @@ ETHEREUM TAIKO #NODE TAIKO
 
 
 ### ####
+750,284,459 USDT =1 RITUAL : 30$ = 25009481 RITUAL 
+sangbejo19.base.eth 
+0x2D815240A61731c75Fa01b2793E1D3eD09F289d0
 ####÷÷÷####
 BITCOIN MAINNET 
 TAPROOT #86 #45
