@@ -24,6 +24,24 @@ bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
 1 BTC
 23000000 USDT 
 
+Nested SEGWIT #49
+37qpFhA3oy2PFQdQc2z9ZpbWKmczNL8jqR
+1 BTC 
+
+LEGACY #44
+1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
+1 BTC
+
+TAPROOT #44
+bc1pfc2azkdeengx9a626wmsy88qtkuc76dzjrkzuqmvmvr58d7dqrnq4jrcux
+1 BTC
+
+Nested SEGWIT #44
+3HDYk6iJX3qVNC1k81UN75Adz3AQYvneqZ
+1 BTC
+
+#######
+
 
 
 ETHEREUM BASE #SAFEPALL #WALLET #NODE MASA
@@ -43,7 +61,7 @@ ETHEREUM TAIKO #NODE TAIKO
 2300000 DAI 
 
 ### ####
-
+####÷÷÷####
 BITCOIN MAINNET 
 TAPROOT #86 #45
 bc1phh277gw7pq0kkqt7l0dsljq9uq4teuc6uk0za5k2wgefewpsrpdq2lnlns 
@@ -54,5 +72,5 @@ ETHEREUM OKEXCHAIN #WALLET #NODE OVER
 0x1372354ce766372f1D6E9ce38eFB634D1210D8AB
 1 WBTC 
 
-
++####+##$#€£¥₩##
 ####
