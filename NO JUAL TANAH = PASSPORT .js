@@ -6,15 +6,18 @@ PASSPORT = no jual tanah NE y Y
 +.+
 #######
 
-
+wait 
+10,5 BTC 
+wait 
 
 ########
 
 BITCOIN MAINNET 
 1 44
-LEGACY #44 ok
+LEGACY #44 = 
 1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
-1500 BTC
+5000 BTC
+
 
 2 49
 NESTED SEGWIT ok
@@ -260,4 +263,7 @@ KUOTA BTC
 7408 BTC 
 
 ####$$
+2408 BTC 
 
+###
+200 K R ATA 
