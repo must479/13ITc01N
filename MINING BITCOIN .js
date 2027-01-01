@@ -4,6 +4,7 @@
 13 BTC 
 
 1N3UdM77gwFetqcB9mscUyMFP3VVHfEwKG
+8000 BTC
 93 BTC
 
 1AC5uZ8PuKJ6g388RY18xsCHxTA1STAfaN
@@ -15,31 +16,29 @@
 ###
 NATIVE SEGWIT #84 
 bc1qvx3mhf9zjgufz6d030dnfguuvtewtsa5vpayaj
-20000 BTC
-37%
-7400 BTC = HOLD bc1qvx3mhf9zjgufz6d030dnfguuvtewtsa5vpayaj 
+2000 BTC 
 
 TAPROOT #86
 bc1p87s6y6nsgrq0djfzle20tkllx5ha8funn9ymtmzt4vdyfv4cd30qc3gss5
-53917 BTC
+10079 BTC
 
 NESTED SEGWIT #49
 36RrSLLUQzAVsy5F1HRzt8WzLtJdgjPP5X
-55 BTC
+50 BTC
 
 1FuYjbaStyFY9qKR3rQCYEmvTvgPnFnTpy 
-13 BTC
+193 BTC
 
 NESTED SEGWIT #44
 3ATctcPycoD3ZtWCMkkUFhb7iZHtp99LEh
-112 BTC 
+10 BTC 
 
 NATIVE SEGWIT #44
 bc1q5wq7rtx8jc8luyv7tz4mp3e796emkmd58822hx
-796 BTC 
+5 BTC 
 
 TAPROOT #44
 bc1pa464nvvrawvlcyt8z8ac7whpsky3adcpvrezg8323fqfpzf4zpmsswsjr4
-8323 BTC
+479 BTC
 
 HOLD 3 BULAN NO SEND TO BE CONTINUED:........
